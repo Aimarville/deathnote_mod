@@ -1,0 +1,21 @@
+{
+  "type": "deathnote:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:chicken"
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "attacker",
+      "predicate": {
+        "type": "minecraft:wither"
+      }
+    }
+  ],
+  "item": "deathnote:shinigami_feather",
+  "chance": 0.1
+}

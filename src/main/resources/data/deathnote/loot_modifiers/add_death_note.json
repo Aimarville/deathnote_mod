@@ -1,0 +1,20 @@
+{
+  "type": "deathnote:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:bat"
+      }
+    },
+    {
+        "condition": "minecraft:random_chance",
+        "chance": 0.005
+    }
+  ],
+  "item": {
+    "count": 1,
+    "id": "deathnote:death_note_book"
+  }
+}

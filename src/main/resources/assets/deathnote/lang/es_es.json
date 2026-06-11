@@ -1,0 +1,10 @@
+{
+  "item.deathnote.death_note_book": "§cDeath Note",
+  "item.deathnote.shinigami_feather": "§cPluma de Shinigami",
+  "item.deathnote.death_note_page": "§cPágina de la Death Note",
+
+  "deathnote.message.chosen": "§cLa Death Note te ha elegido a ti",
+  "deathnote.message.claimed": "§cAhora la Death Note te pertenece",
+  "deathnote.message.target_died": "%s ha muerto entre terrible sufrimiento.",
+  "deathnote.message.page_consumed": "Una página de la Death Note ha sido consumida"
+}

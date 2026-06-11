@@ -1,0 +1,10 @@
+{
+  "item.deathnote.death_note_book": "§cDeath Note",
+  "item.deathnote.shinigami_feather": "§cShinigami Feather",
+  "item.deathnote.death_note_page": "§cDeath Note Page",
+
+  "deathnote.message.chosen": "§cThe Death Note has chosen you",
+  "deathnote.message.claimed": "§cNow the Death Note belongs to you",
+  "deathnote.message.target_died": "%s has died in terrible suffering.",
+  "deathnote.message.page_consumed": "A page of the Death Note has been consumed"
+}
